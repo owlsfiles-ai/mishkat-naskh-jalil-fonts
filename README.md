@@ -1,5 +1,12 @@
 # مشكاة وسراج — نسخ وجليل حرّان
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [⬇️ `mishkat-naskh-jalil-fonts-v0.1.0.zip`](https://github.com/owlsfiles-ai/mishkat-naskh-jalil-fonts/releases/download/v0.1.0/mishkat-naskh-jalil-fonts-v0.1.0.zip)
+- [صفحة الإصدارات | Releases](https://github.com/owlsfiles-ai/mishkat-naskh-jalil-fonts/releases)
+<!-- downloads:end -->
+
 اثنا عشر خطًا عربيًا حرًّا برخصة SIL OFL 1.1، في خطّين بصريين مختلفين
 ظاهرًا، وست فئات توازي وظائف مجموعات خطوط المصاحف المعروفة (نسخ عادي،
 نسخ سميك، نسخ منقط للتتبع، نسخ مفرّغ، جليل للعرض الكبير، جليل منقط)
