@@ -109,3 +109,10 @@ dotted jalil, in TTF and woff2 with specimens. Original alternative
 names; not King Fahd Complex fonts, not copied from, affiliated with
 or approved by it, and no claim of mushaf ضبط is made. See the limits
 above.
+
+## الأرقام واللاتينية / Digits & Latin
+
+- اللاتينية الأساسية (U+0020–U+007E) كاملة في كل خط، فالنص المختلط لا يتأثر.
+- الأرقام الغربية 0123456789 والشرقية ٠١٢٣٤٥٦٧٨٩ والفارسية ۰۱۲۳۴۵۶۷۸۹ موجودة كلها.
+- التبديل بينها بميزات OpenType: `ss20` شرقي، `ss21` فارسي، `ss22` غربي.
+  مثال CSS: `font-feature-settings: "ss20" 1;`

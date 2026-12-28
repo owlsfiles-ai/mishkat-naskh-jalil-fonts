@@ -9,3 +9,5 @@
 - التحويلات: إعادة تناسب غير خطية، تنقيط على حدود الحرف، تفريغ بهندسة
   الإزاحة (shapely)، وتقليص تغطية المنقط والمفرغ.
 - الحدود موثقة في README: بدائل عرض ونص حرة، لا ادعاء ضبط مصحفي.
+
+- 2026-12-28: Latin protection verified (Basic Latin complete); digit switching ss20 (Eastern), ss21 (Persian), ss22 (Western) added to every font; missing Persian digits aliased to Eastern glyphs where absent. See src/add_digit_switch.py.
